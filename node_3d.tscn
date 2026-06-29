@@ -1,0 +1,2361 @@
+[gd_scene format=3 uid="uid://pa2k30pxdl4"]
+
+[ext_resource type="Script" uid="uid://ti3ufeor6nyy" path="res://camera_3d.gd" id="1_jka67"]
+[ext_resource type="PackedScene" uid="uid://csmsin51umim6" path="res://Cat.gltf" id="3_r3fl7"]
+[ext_resource type="PackedScene" uid="uid://bn0qt52bxlt0t" path="res://GLB format/block-grass-large-tall.glb" id="4_jka67"]
+[ext_resource type="Script" uid="uid://gc7b8qmt8gfu" path="res://player.gd" id="4_jsk3o"]
+[ext_resource type="PackedScene" uid="uid://b6tk0pcqiqrsy" path="res://source/MiniKotostArtf.glb" id="5_4arys"]
+[ext_resource type="PackedScene" uid="uid://bp3sc2jb0v5b" path="res://barbecue_grill.glb" id="6_i5arm"]
+[ext_resource type="Script" uid="uid://cebcebvn07mxe" path="res://area_3d.gd" id="7_wc5p8"]
+[ext_resource type="PackedScene" uid="uid://boawdjcb27fa" path="res://Steak.glb" id="8_jsk3o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ndusb"]
+size = Vector3(2, 1.1, 0.5)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_i5arm"]
+height = 0.442688
+radius = 0.23046875
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cywih"]
+size = Vector3(0.59072876, 0.5371399, 0.5387554)
+
+[node name="Node3D" type="Node3D" unique_id=464968760]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=547692764]
+transform = Transform3D(1, 0, 0, 0, 0.57357645, 0.81915206, 0, -0.81915206, 0.57357645, -12.09819, 24.972618, 7)
+script = ExtResource("1_jka67")
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1727044079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.09819, 14.972619, 0)
+script = ExtResource("4_jsk3o")
+
+[node name="Cat" parent="Player" unique_id=644342151 instance=ExtResource("3_r3fl7")]
+transform = Transform3D(-1, 7.8879446e-16, -8.7422784e-08, -4.3294648e-08, 0.8687602, 0.49523312, 7.594943e-08, 0.49523312, -0.8687602, 0, 0, 0)
+
+[node name="MiniKotostArtf" parent="Player" unique_id=1401829 instance=ExtResource("5_4arys")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6705532, 0)
+visible = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1818852152]
+shape = SubResource("BoxShape3D_ndusb")
+
+[node name="block-grass-large-tall2" parent="." unique_id=605244800 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, 0.06782985)
+
+[node name="block-grass-large-tall3" parent="." unique_id=1896237314 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, 0.06782985)
+
+[node name="block-grass-large-tall4" parent="." unique_id=2045374678 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, 0.06782985)
+
+[node name="block-grass-large-tall5" parent="." unique_id=1999728167 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, 0.06782985)
+
+[node name="block-grass-large-tall6" parent="." unique_id=1403734680 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -1.3969917)
+
+[node name="block-grass-large-tall7" parent="." unique_id=1620375493 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -1.606689)
+
+[node name="block-grass-large-tall8" parent="." unique_id=763362844 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -1.654196)
+
+[node name="block-grass-large-tall9" parent="." unique_id=138907828 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -1.8285434)
+
+[node name="block-grass-large-tall10" parent="." unique_id=1639986127 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, 3.019869)
+
+[node name="block-grass-large-tall11" parent="." unique_id=1889758060 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, 3.019869)
+
+[node name="block-grass-large-tall12" parent="." unique_id=1162211454 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, 3.019869)
+
+[node name="block-grass-large-tall13" parent="." unique_id=1049683874 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, 3.019869)
+
+[node name="block-grass-large-tall14" parent="." unique_id=1076859525 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, 1.5550475)
+
+[node name="block-grass-large-tall15" parent="." unique_id=126893556 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, 1.3453503)
+
+[node name="block-grass-large-tall16" parent="." unique_id=1284353394 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, 1.2978432)
+
+[node name="block-grass-large-tall17" parent="." unique_id=233554864 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, 1.1234958)
+
+[node name="block-grass-large-tall18" parent="." unique_id=903790057 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall19" parent="." unique_id=1676159959 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall20" parent="." unique_id=1847288241 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall21" parent="." unique_id=1615121969 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall22" parent="." unique_id=13614043 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, 4.4330206)
+
+[node name="block-grass-large-tall23" parent="." unique_id=1487025520 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, 4.2233233)
+
+[node name="block-grass-large-tall24" parent="." unique_id=2144723607 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, 4.1758165)
+
+[node name="block-grass-large-tall25" parent="." unique_id=1039954111 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, 4.0014687)
+
+[node name="block-grass-large-tall26" parent="." unique_id=1207116230 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall27" parent="." unique_id=1063770418 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall28" parent="." unique_id=1391313393 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall29" parent="." unique_id=77098009 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall30" parent="." unique_id=821878735 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, 4.4330206)
+
+[node name="block-grass-large-tall31" parent="." unique_id=1912025213 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, 4.2233233)
+
+[node name="block-grass-large-tall32" parent="." unique_id=1519419766 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, 4.1758165)
+
+[node name="block-grass-large-tall33" parent="." unique_id=677768738 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, 4.0014687)
+
+[node name="block-grass-large-tall34" parent="." unique_id=1436851258 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall35" parent="." unique_id=1309495358 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall36" parent="." unique_id=462410470 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall37" parent="." unique_id=863428725 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall38" parent="." unique_id=1644956208 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, 1.184617)
+
+[node name="block-grass-large-tall39" parent="." unique_id=255526644 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, 0.9749198)
+
+[node name="block-grass-large-tall40" parent="." unique_id=598530739 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, 0.927413)
+
+[node name="block-grass-large-tall41" parent="." unique_id=718069872 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, 0.7530651)
+
+[node name="block-grass-large-tall42" parent="." unique_id=1794908507 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall43" parent="." unique_id=741135096 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall44" parent="." unique_id=422456520 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall45" parent="." unique_id=1915806691 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall46" parent="." unique_id=181732209 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, 1.184617)
+
+[node name="block-grass-large-tall47" parent="." unique_id=556473828 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, 0.9749198)
+
+[node name="block-grass-large-tall48" parent="." unique_id=1969345721 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, 0.927413)
+
+[node name="block-grass-large-tall49" parent="." unique_id=1785309874 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, 0.7530651)
+
+[node name="block-grass-large-tall50" parent="." unique_id=1897226594 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -6.4824476)
+
+[node name="block-grass-large-tall51" parent="." unique_id=988407491 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -6.4824476)
+
+[node name="block-grass-large-tall52" parent="." unique_id=180007105 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -6.4824476)
+
+[node name="block-grass-large-tall53" parent="." unique_id=841801307 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -6.4824476)
+
+[node name="block-grass-large-tall54" parent="." unique_id=673062272 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -7.9472694)
+
+[node name="block-grass-large-tall55" parent="." unique_id=1394688057 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -8.156967)
+
+[node name="block-grass-large-tall56" parent="." unique_id=1665932071 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -8.2044735)
+
+[node name="block-grass-large-tall57" parent="." unique_id=268443280 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -8.378821)
+
+[node name="block-grass-large-tall58" parent="." unique_id=982323116 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -3.5304086)
+
+[node name="block-grass-large-tall59" parent="." unique_id=728350128 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -3.5304086)
+
+[node name="block-grass-large-tall60" parent="." unique_id=1532689301 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -3.5304086)
+
+[node name="block-grass-large-tall61" parent="." unique_id=299710031 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -3.5304086)
+
+[node name="block-grass-large-tall62" parent="." unique_id=1555251980 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -4.99523)
+
+[node name="block-grass-large-tall63" parent="." unique_id=163449550 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -5.2049274)
+
+[node name="block-grass-large-tall64" parent="." unique_id=1024060894 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -5.2524347)
+
+[node name="block-grass-large-tall65" parent="." unique_id=1204670761 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -5.4267817)
+
+[node name="block-grass-large-tall66" parent="." unique_id=1454800610 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall67" parent="." unique_id=1907573702 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall68" parent="." unique_id=1634381535 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall69" parent="." unique_id=384292816 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -2.117257)
+
+[node name="block-grass-large-tall70" parent="." unique_id=819091823 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -2.3269544)
+
+[node name="block-grass-large-tall71" parent="." unique_id=1289926241 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -2.3744612)
+
+[node name="block-grass-large-tall72" parent="." unique_id=492910761 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall73" parent="." unique_id=1273033218 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall74" parent="." unique_id=904878010 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall75" parent="." unique_id=1988249105 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall76" parent="." unique_id=1298908622 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -2.117257)
+
+[node name="block-grass-large-tall77" parent="." unique_id=1442024726 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -2.3269544)
+
+[node name="block-grass-large-tall78" parent="." unique_id=1122859670 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -2.3744612)
+
+[node name="block-grass-large-tall79" parent="." unique_id=2080274866 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -2.548809)
+
+[node name="block-grass-large-tall80" parent="." unique_id=189706160 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall81" parent="." unique_id=1240314481 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall82" parent="." unique_id=342767803 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall83" parent="." unique_id=379622597 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall84" parent="." unique_id=1899762573 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -5.3656607)
+
+[node name="block-grass-large-tall85" parent="." unique_id=1326546032 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -5.575358)
+
+[node name="block-grass-large-tall86" parent="." unique_id=1711748759 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -5.6228647)
+
+[node name="block-grass-large-tall87" parent="." unique_id=2132353778 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -5.7972126)
+
+[node name="block-grass-large-tall88" parent="." unique_id=495378898 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall89" parent="." unique_id=1340473983 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall90" parent="." unique_id=1389873098 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall91" parent="." unique_id=125645278 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall92" parent="." unique_id=1449397411 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -5.3656607)
+
+[node name="block-grass-large-tall93" parent="." unique_id=849792291 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -5.575358)
+
+[node name="block-grass-large-tall94" parent="." unique_id=272921219 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -5.6228647)
+
+[node name="block-grass-large-tall95" parent="." unique_id=42031785 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -5.7972126)
+
+[node name="block-grass-large-tall96" parent="." unique_id=1392486549 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -13.132686)
+
+[node name="block-grass-large-tall97" parent="." unique_id=322018784 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -13.132686)
+
+[node name="block-grass-large-tall98" parent="." unique_id=602066167 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -13.132686)
+
+[node name="block-grass-large-tall99" parent="." unique_id=536782588 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -13.132686)
+
+[node name="block-grass-large-tall100" parent="." unique_id=1227435537 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -14.597507)
+
+[node name="block-grass-large-tall101" parent="." unique_id=1461835281 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -14.807205)
+
+[node name="block-grass-large-tall102" parent="." unique_id=1839232953 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -14.854712)
+
+[node name="block-grass-large-tall103" parent="." unique_id=753425881 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -15.029059)
+
+[node name="block-grass-large-tall104" parent="." unique_id=1271727042 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -10.180647)
+
+[node name="block-grass-large-tall105" parent="." unique_id=857023420 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -10.180647)
+
+[node name="block-grass-large-tall106" parent="." unique_id=31480402 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -10.180647)
+
+[node name="block-grass-large-tall107" parent="." unique_id=444537431 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -10.180647)
+
+[node name="block-grass-large-tall108" parent="." unique_id=1481617490 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -11.645468)
+
+[node name="block-grass-large-tall109" parent="." unique_id=268960366 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -11.8551655)
+
+[node name="block-grass-large-tall110" parent="." unique_id=882913016 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -11.902673)
+
+[node name="block-grass-large-tall111" parent="." unique_id=941762672 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -12.07702)
+
+[node name="block-grass-large-tall112" parent="." unique_id=61957076 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall113" parent="." unique_id=500920205 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall114" parent="." unique_id=2106988538 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall115" parent="." unique_id=2073276934 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -8.767495)
+
+[node name="block-grass-large-tall116" parent="." unique_id=1263400366 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -8.977192)
+
+[node name="block-grass-large-tall117" parent="." unique_id=75428077 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -9.024699)
+
+[node name="block-grass-large-tall118" parent="." unique_id=797850850 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall119" parent="." unique_id=497435133 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall120" parent="." unique_id=570869128 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall121" parent="." unique_id=628086672 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -6.8711777)
+
+[node name="block-grass-large-tall122" parent="." unique_id=1363317066 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -8.767495)
+
+[node name="block-grass-large-tall123" parent="." unique_id=977540678 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -8.977192)
+
+[node name="block-grass-large-tall124" parent="." unique_id=1900957010 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -9.024699)
+
+[node name="block-grass-large-tall125" parent="." unique_id=222945944 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -9.199047)
+
+[node name="block-grass-large-tall126" parent="." unique_id=240598185 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall127" parent="." unique_id=1682144961 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall128" parent="." unique_id=1313125368 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall129" parent="." unique_id=2020224755 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall130" parent="." unique_id=749121123 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -12.015899)
+
+[node name="block-grass-large-tall131" parent="." unique_id=1401580345 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -12.225595)
+
+[node name="block-grass-large-tall132" parent="." unique_id=747140776 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -12.273103)
+
+[node name="block-grass-large-tall133" parent="." unique_id=2115256553 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -12.447451)
+
+[node name="block-grass-large-tall134" parent="." unique_id=1242070615 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall135" parent="." unique_id=1831713348 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall136" parent="." unique_id=1851456374 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall137" parent="." unique_id=2003624745 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall138" parent="." unique_id=949770174 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -12.015899)
+
+[node name="block-grass-large-tall139" parent="." unique_id=33981088 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -12.225595)
+
+[node name="block-grass-large-tall140" parent="." unique_id=717680801 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -12.273103)
+
+[node name="block-grass-large-tall141" parent="." unique_id=919658272 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -12.447451)
+
+[node name="block-grass-large-tall142" parent="." unique_id=1998535484 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -19.657173)
+
+[node name="block-grass-large-tall143" parent="." unique_id=1575298622 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -19.657173)
+
+[node name="block-grass-large-tall144" parent="." unique_id=1412249874 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -19.657173)
+
+[node name="block-grass-large-tall145" parent="." unique_id=1402241894 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -19.657173)
+
+[node name="block-grass-large-tall146" parent="." unique_id=293424728 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -21.121996)
+
+[node name="block-grass-large-tall147" parent="." unique_id=1773048394 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -21.331694)
+
+[node name="block-grass-large-tall148" parent="." unique_id=1326273674 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -21.3792)
+
+[node name="block-grass-large-tall149" parent="." unique_id=75191358 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -21.553547)
+
+[node name="block-grass-large-tall188" parent="." unique_id=1013181315 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.2141285, -1.0014054, -20.17314)
+
+[node name="block-grass-large-tall189" parent="." unique_id=1430053627 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.232262, -1.0014054, -20.382837)
+
+[node name="block-grass-large-tall190" parent="." unique_id=537997662 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.260839, -1.0014054, -20.430344)
+
+[node name="block-grass-large-tall191" parent="." unique_id=1836074059 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3883195, -1.0014054, -20.60469)
+
+[node name="block-grass-large-tall150" parent="." unique_id=7084111 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -16.705135)
+
+[node name="block-grass-large-tall151" parent="." unique_id=366900503 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -16.705135)
+
+[node name="block-grass-large-tall152" parent="." unique_id=218070816 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -16.705135)
+
+[node name="block-grass-large-tall153" parent="." unique_id=1936399654 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -16.705135)
+
+[node name="block-grass-large-tall154" parent="." unique_id=1814930268 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -18.169956)
+
+[node name="block-grass-large-tall155" parent="." unique_id=2137710129 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -18.379654)
+
+[node name="block-grass-large-tall156" parent="." unique_id=1355914525 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -18.427162)
+
+[node name="block-grass-large-tall157" parent="." unique_id=88989220 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -18.60151)
+
+[node name="block-grass-large-tall158" parent="." unique_id=658029753 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall159" parent="." unique_id=1578497985 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall160" parent="." unique_id=1369392690 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall161" parent="." unique_id=1844764638 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -15.291984)
+
+[node name="block-grass-large-tall162" parent="." unique_id=452783243 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -15.50168)
+
+[node name="block-grass-large-tall163" parent="." unique_id=88878130 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -15.549188)
+
+[node name="block-grass-large-tall164" parent="." unique_id=1101146163 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall165" parent="." unique_id=1076057470 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall166" parent="." unique_id=1914809512 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall167" parent="." unique_id=579643753 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall168" parent="." unique_id=1187900543 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -15.291984)
+
+[node name="block-grass-large-tall169" parent="." unique_id=10391340 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -15.50168)
+
+[node name="block-grass-large-tall170" parent="." unique_id=1219343107 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -15.549188)
+
+[node name="block-grass-large-tall171" parent="." unique_id=1249156374 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -15.723536)
+
+[node name="block-grass-large-tall172" parent="." unique_id=1581558759 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall173" parent="." unique_id=1201628131 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall174" parent="." unique_id=91181550 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall175" parent="." unique_id=39494673 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall176" parent="." unique_id=559832439 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -18.540386)
+
+[node name="block-grass-large-tall177" parent="." unique_id=445029964 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -18.750084)
+
+[node name="block-grass-large-tall178" parent="." unique_id=753346992 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -18.797592)
+
+[node name="block-grass-large-tall179" parent="." unique_id=1435134224 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -18.97194)
+
+[node name="block-grass-large-tall180" parent="." unique_id=2057518778 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall181" parent="." unique_id=424755367 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall182" parent="." unique_id=1507774701 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall183" parent="." unique_id=652101984 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall184" parent="." unique_id=343175441 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -18.540386)
+
+[node name="block-grass-large-tall185" parent="." unique_id=1219210769 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -18.750084)
+
+[node name="block-grass-large-tall186" parent="." unique_id=317276760 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -18.797592)
+
+[node name="block-grass-large-tall187" parent="." unique_id=516968582 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -18.97194)
+
+[node name="block-grass-large-tall192" parent="." unique_id=1407300634 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, 0.06782985)
+
+[node name="block-grass-large-tall193" parent="." unique_id=573578889 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, 0.06782985)
+
+[node name="block-grass-large-tall194" parent="." unique_id=1973320343 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, 0.06782985)
+
+[node name="block-grass-large-tall195" parent="." unique_id=1791458346 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, 0.06782985)
+
+[node name="block-grass-large-tall196" parent="." unique_id=482938688 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -1.3969917)
+
+[node name="block-grass-large-tall197" parent="." unique_id=2035817166 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -1.606689)
+
+[node name="block-grass-large-tall198" parent="." unique_id=1719467932 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -1.654196)
+
+[node name="block-grass-large-tall199" parent="." unique_id=1498628925 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -1.8285434)
+
+[node name="block-grass-large-tall200" parent="." unique_id=1390673275 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, 3.019869)
+
+[node name="block-grass-large-tall201" parent="." unique_id=1060072886 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, 3.019869)
+
+[node name="block-grass-large-tall202" parent="." unique_id=5442482 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, 3.019869)
+
+[node name="block-grass-large-tall203" parent="." unique_id=417650880 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, 3.019869)
+
+[node name="block-grass-large-tall204" parent="." unique_id=1585167091 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, 1.5550475)
+
+[node name="block-grass-large-tall205" parent="." unique_id=82459060 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, 1.3453503)
+
+[node name="block-grass-large-tall206" parent="." unique_id=845424276 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, 1.2978432)
+
+[node name="block-grass-large-tall207" parent="." unique_id=1504417844 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, 1.1234958)
+
+[node name="block-grass-large-tall208" parent="." unique_id=1464809016 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall209" parent="." unique_id=989815999 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall210" parent="." unique_id=1297903307 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall211" parent="." unique_id=1317841375 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall212" parent="." unique_id=525708666 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, 4.4330206)
+
+[node name="block-grass-large-tall213" parent="." unique_id=611829293 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, 4.2233233)
+
+[node name="block-grass-large-tall214" parent="." unique_id=798532897 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, 4.1758165)
+
+[node name="block-grass-large-tall215" parent="." unique_id=1066811742 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, 4.0014687)
+
+[node name="block-grass-large-tall216" parent="." unique_id=244490153 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall217" parent="." unique_id=852603873 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall218" parent="." unique_id=1593821508 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall219" parent="." unique_id=652279467 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, 5.8978424)
+
+[node name="block-grass-large-tall220" parent="." unique_id=409278956 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, 4.4330206)
+
+[node name="block-grass-large-tall221" parent="." unique_id=669836647 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, 4.2233233)
+
+[node name="block-grass-large-tall222" parent="." unique_id=1004568928 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, 4.1758165)
+
+[node name="block-grass-large-tall223" parent="." unique_id=1925301300 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, 4.0014687)
+
+[node name="block-grass-large-tall224" parent="." unique_id=1097190826 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall225" parent="." unique_id=1820427441 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall226" parent="." unique_id=1655896830 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall227" parent="." unique_id=492902241 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall228" parent="." unique_id=1886930107 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, 1.184617)
+
+[node name="block-grass-large-tall229" parent="." unique_id=1598017117 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, 0.9749198)
+
+[node name="block-grass-large-tall230" parent="." unique_id=1612136886 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, 0.927413)
+
+[node name="block-grass-large-tall231" parent="." unique_id=1754189732 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, 0.7530651)
+
+[node name="block-grass-large-tall232" parent="." unique_id=67172907 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall233" parent="." unique_id=1487976904 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall234" parent="." unique_id=1557879378 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall235" parent="." unique_id=1450874431 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, 2.6494389)
+
+[node name="block-grass-large-tall236" parent="." unique_id=1454813641 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, 1.184617)
+
+[node name="block-grass-large-tall237" parent="." unique_id=1501497966 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, 0.9749198)
+
+[node name="block-grass-large-tall238" parent="." unique_id=1062563333 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, 0.927413)
+
+[node name="block-grass-large-tall239" parent="." unique_id=1915892420 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, 0.7530651)
+
+[node name="block-grass-large-tall240" parent="." unique_id=1542784987 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -6.4824476)
+
+[node name="block-grass-large-tall241" parent="." unique_id=911313668 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -6.4824476)
+
+[node name="block-grass-large-tall242" parent="." unique_id=672070524 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -6.4824476)
+
+[node name="block-grass-large-tall243" parent="." unique_id=1547058369 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -6.4824476)
+
+[node name="block-grass-large-tall244" parent="." unique_id=749981919 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -7.9472694)
+
+[node name="block-grass-large-tall245" parent="." unique_id=354319195 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -8.156967)
+
+[node name="block-grass-large-tall246" parent="." unique_id=1511896906 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -8.2044735)
+
+[node name="block-grass-large-tall247" parent="." unique_id=1739996118 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -8.378821)
+
+[node name="block-grass-large-tall248" parent="." unique_id=1809432406 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -3.5304086)
+
+[node name="block-grass-large-tall249" parent="." unique_id=45113656 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -3.5304086)
+
+[node name="block-grass-large-tall250" parent="." unique_id=213109923 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -3.5304086)
+
+[node name="block-grass-large-tall251" parent="." unique_id=373647631 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -3.5304086)
+
+[node name="block-grass-large-tall252" parent="." unique_id=1359680863 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -4.99523)
+
+[node name="block-grass-large-tall253" parent="." unique_id=1755443415 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -5.2049274)
+
+[node name="block-grass-large-tall254" parent="." unique_id=697706900 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -5.2524347)
+
+[node name="block-grass-large-tall255" parent="." unique_id=720619235 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -5.4267817)
+
+[node name="block-grass-large-tall256" parent="." unique_id=1331635792 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall257" parent="." unique_id=2068339985 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall258" parent="." unique_id=143603446 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall259" parent="." unique_id=1048045132 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -2.117257)
+
+[node name="block-grass-large-tall260" parent="." unique_id=518078949 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -2.3269544)
+
+[node name="block-grass-large-tall261" parent="." unique_id=468568466 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -2.3744612)
+
+[node name="block-grass-large-tall262" parent="." unique_id=218952924 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall263" parent="." unique_id=1718967938 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall264" parent="." unique_id=489778289 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall265" parent="." unique_id=474819198 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -0.6524353)
+
+[node name="block-grass-large-tall266" parent="." unique_id=79285573 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -2.117257)
+
+[node name="block-grass-large-tall267" parent="." unique_id=1865648333 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -2.3269544)
+
+[node name="block-grass-large-tall268" parent="." unique_id=882028248 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -2.3744612)
+
+[node name="block-grass-large-tall269" parent="." unique_id=31154166 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -2.548809)
+
+[node name="block-grass-large-tall270" parent="." unique_id=528290348 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall271" parent="." unique_id=253841019 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall272" parent="." unique_id=160347610 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall273" parent="." unique_id=1613895868 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall274" parent="." unique_id=1822161110 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -5.3656607)
+
+[node name="block-grass-large-tall275" parent="." unique_id=1326853562 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -5.575358)
+
+[node name="block-grass-large-tall276" parent="." unique_id=1942902259 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -5.6228647)
+
+[node name="block-grass-large-tall277" parent="." unique_id=1244158944 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -5.7972126)
+
+[node name="block-grass-large-tall278" parent="." unique_id=1029655904 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall279" parent="." unique_id=233982758 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall280" parent="." unique_id=1299823265 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall281" parent="." unique_id=50078665 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -3.9008389)
+
+[node name="block-grass-large-tall282" parent="." unique_id=1411477093 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -5.3656607)
+
+[node name="block-grass-large-tall283" parent="." unique_id=1912359094 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -5.575358)
+
+[node name="block-grass-large-tall284" parent="." unique_id=1537841597 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -5.6228647)
+
+[node name="block-grass-large-tall285" parent="." unique_id=1732237328 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -5.7972126)
+
+[node name="block-grass-large-tall286" parent="." unique_id=1800977969 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -13.132686)
+
+[node name="block-grass-large-tall287" parent="." unique_id=1572856507 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -13.132686)
+
+[node name="block-grass-large-tall288" parent="." unique_id=1956685882 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -13.132686)
+
+[node name="block-grass-large-tall289" parent="." unique_id=1967897302 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -13.132686)
+
+[node name="block-grass-large-tall290" parent="." unique_id=1194076214 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -14.597507)
+
+[node name="block-grass-large-tall291" parent="." unique_id=1745567833 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -14.807205)
+
+[node name="block-grass-large-tall292" parent="." unique_id=571253473 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -14.854712)
+
+[node name="block-grass-large-tall293" parent="." unique_id=1278357459 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -15.029059)
+
+[node name="block-grass-large-tall294" parent="." unique_id=1474901742 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -10.180647)
+
+[node name="block-grass-large-tall295" parent="." unique_id=17864674 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -10.180647)
+
+[node name="block-grass-large-tall296" parent="." unique_id=284821767 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -10.180647)
+
+[node name="block-grass-large-tall297" parent="." unique_id=1105190276 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -10.180647)
+
+[node name="block-grass-large-tall298" parent="." unique_id=2109316766 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -11.645468)
+
+[node name="block-grass-large-tall299" parent="." unique_id=940080548 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -11.8551655)
+
+[node name="block-grass-large-tall300" parent="." unique_id=1955042193 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -11.902673)
+
+[node name="block-grass-large-tall301" parent="." unique_id=1366863181 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -12.07702)
+
+[node name="block-grass-large-tall302" parent="." unique_id=1506793847 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall303" parent="." unique_id=613632327 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall304" parent="." unique_id=829446012 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall305" parent="." unique_id=1238921389 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -8.767495)
+
+[node name="block-grass-large-tall306" parent="." unique_id=1603971678 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -8.977192)
+
+[node name="block-grass-large-tall307" parent="." unique_id=910654419 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -9.024699)
+
+[node name="block-grass-large-tall308" parent="." unique_id=1521530833 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall309" parent="." unique_id=1690972277 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall310" parent="." unique_id=1075713270 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -7.3026733)
+
+[node name="block-grass-large-tall311" parent="." unique_id=885450614 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -6.8711777)
+
+[node name="block-grass-large-tall312" parent="." unique_id=83391126 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -8.767495)
+
+[node name="block-grass-large-tall313" parent="." unique_id=1896806406 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -8.977192)
+
+[node name="block-grass-large-tall314" parent="." unique_id=846773320 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -9.024699)
+
+[node name="block-grass-large-tall315" parent="." unique_id=678590129 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -9.199047)
+
+[node name="block-grass-large-tall316" parent="." unique_id=895060157 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall317" parent="." unique_id=2037656231 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall318" parent="." unique_id=1910446337 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall319" parent="." unique_id=1321218 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall320" parent="." unique_id=1916532192 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -12.015899)
+
+[node name="block-grass-large-tall321" parent="." unique_id=152437248 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -12.225595)
+
+[node name="block-grass-large-tall322" parent="." unique_id=1406328657 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -12.273103)
+
+[node name="block-grass-large-tall323" parent="." unique_id=145658201 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -12.447451)
+
+[node name="block-grass-large-tall324" parent="." unique_id=498726425 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall325" parent="." unique_id=1274323127 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall326" parent="." unique_id=1718252420 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall327" parent="." unique_id=1693632491 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -10.551077)
+
+[node name="block-grass-large-tall328" parent="." unique_id=992595111 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -12.015899)
+
+[node name="block-grass-large-tall329" parent="." unique_id=1250262262 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -12.225595)
+
+[node name="block-grass-large-tall330" parent="." unique_id=346019833 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -12.273103)
+
+[node name="block-grass-large-tall331" parent="." unique_id=440737038 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -12.447451)
+
+[node name="block-grass-large-tall332" parent="." unique_id=256068220 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -19.657173)
+
+[node name="block-grass-large-tall333" parent="." unique_id=100712263 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -19.657173)
+
+[node name="block-grass-large-tall334" parent="." unique_id=636025813 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -19.657173)
+
+[node name="block-grass-large-tall335" parent="." unique_id=985136253 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -19.657173)
+
+[node name="block-grass-large-tall336" parent="." unique_id=82507585 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -21.121996)
+
+[node name="block-grass-large-tall337" parent="." unique_id=397190705 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -21.331694)
+
+[node name="block-grass-large-tall338" parent="." unique_id=2052072866 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -21.3792)
+
+[node name="block-grass-large-tall339" parent="." unique_id=1558825028 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -21.553547)
+
+[node name="block-grass-large-tall340" parent="." unique_id=3826294 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.904692, -1.0014054, -20.17314)
+
+[node name="block-grass-large-tall341" parent="." unique_id=819086359 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.922825, -1.0014054, -20.382837)
+
+[node name="block-grass-large-tall342" parent="." unique_id=1671984250 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.951403, -1.0014054, -20.430344)
+
+[node name="block-grass-large-tall343" parent="." unique_id=575079278 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.078882, -1.0014054, -20.60469)
+
+[node name="block-grass-large-tall344" parent="." unique_id=1816277760 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -16.705135)
+
+[node name="block-grass-large-tall345" parent="." unique_id=1917541343 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -16.705135)
+
+[node name="block-grass-large-tall346" parent="." unique_id=238951594 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -16.705135)
+
+[node name="block-grass-large-tall347" parent="." unique_id=685858947 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -16.705135)
+
+[node name="block-grass-large-tall348" parent="." unique_id=294188793 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -18.169956)
+
+[node name="block-grass-large-tall349" parent="." unique_id=291792944 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -18.379654)
+
+[node name="block-grass-large-tall350" parent="." unique_id=1340056448 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -18.427162)
+
+[node name="block-grass-large-tall351" parent="." unique_id=2124431187 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -18.60151)
+
+[node name="block-grass-large-tall352" parent="." unique_id=1531049582 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall353" parent="." unique_id=1035380562 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall354" parent="." unique_id=2094764510 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall355" parent="." unique_id=541993469 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -15.291984)
+
+[node name="block-grass-large-tall356" parent="." unique_id=1080391865 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -15.50168)
+
+[node name="block-grass-large-tall357" parent="." unique_id=1868615057 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -15.549188)
+
+[node name="block-grass-large-tall358" parent="." unique_id=1170350106 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall359" parent="." unique_id=249969497 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall360" parent="." unique_id=1626696782 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall361" parent="." unique_id=2094372386 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -13.827162)
+
+[node name="block-grass-large-tall362" parent="." unique_id=1375921973 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -15.291984)
+
+[node name="block-grass-large-tall363" parent="." unique_id=1971610938 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -15.50168)
+
+[node name="block-grass-large-tall364" parent="." unique_id=1707020260 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -15.549188)
+
+[node name="block-grass-large-tall365" parent="." unique_id=847321142 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -15.723536)
+
+[node name="block-grass-large-tall366" parent="." unique_id=848440322 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall367" parent="." unique_id=782947248 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall368" parent="." unique_id=1475271468 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall369" parent="." unique_id=407880861 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall370" parent="." unique_id=1232909935 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -18.540386)
+
+[node name="block-grass-large-tall371" parent="." unique_id=320655245 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -18.750084)
+
+[node name="block-grass-large-tall372" parent="." unique_id=1383911695 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -18.797592)
+
+[node name="block-grass-large-tall373" parent="." unique_id=59244964 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -18.97194)
+
+[node name="block-grass-large-tall374" parent="." unique_id=875068653 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall375" parent="." unique_id=2056714816 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall376" parent="." unique_id=382870117 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall377" parent="." unique_id=792112393 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -17.075565)
+
+[node name="block-grass-large-tall378" parent="." unique_id=1187363439 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -18.540386)
+
+[node name="block-grass-large-tall379" parent="." unique_id=1402502125 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -18.750084)
+
+[node name="block-grass-large-tall380" parent="." unique_id=751365868 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -18.797592)
+
+[node name="block-grass-large-tall381" parent="." unique_id=868634918 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -18.97194)
+
+[node name="block-grass-large-tall382" parent="." unique_id=522534740 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -27.005753)
+
+[node name="block-grass-large-tall383" parent="." unique_id=1937483857 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -27.005753)
+
+[node name="block-grass-large-tall384" parent="." unique_id=1677688257 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -27.005753)
+
+[node name="block-grass-large-tall385" parent="." unique_id=261807969 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -27.005753)
+
+[node name="block-grass-large-tall386" parent="." unique_id=1634769241 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -28.470573)
+
+[node name="block-grass-large-tall387" parent="." unique_id=146253009 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -28.680271)
+
+[node name="block-grass-large-tall388" parent="." unique_id=509154625 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -28.727777)
+
+[node name="block-grass-large-tall389" parent="." unique_id=1960631841 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -28.902124)
+
+[node name="block-grass-large-tall390" parent="." unique_id=1125320001 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -24.053713)
+
+[node name="block-grass-large-tall391" parent="." unique_id=686576699 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -24.053713)
+
+[node name="block-grass-large-tall392" parent="." unique_id=325084177 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -24.053713)
+
+[node name="block-grass-large-tall393" parent="." unique_id=1139643123 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -24.053713)
+
+[node name="block-grass-large-tall394" parent="." unique_id=1679405336 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -25.518534)
+
+[node name="block-grass-large-tall395" parent="." unique_id=1311534722 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -25.728231)
+
+[node name="block-grass-large-tall396" parent="." unique_id=1772495189 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -25.775738)
+
+[node name="block-grass-large-tall397" parent="." unique_id=611939896 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -25.950087)
+
+[node name="block-grass-large-tall398" parent="." unique_id=166480054 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall399" parent="." unique_id=24638077 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall400" parent="." unique_id=546121245 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall401" parent="." unique_id=365947205 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall402" parent="." unique_id=1745961623 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -22.64056)
+
+[node name="block-grass-large-tall403" parent="." unique_id=537455519 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -22.850258)
+
+[node name="block-grass-large-tall404" parent="." unique_id=551390018 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -22.897766)
+
+[node name="block-grass-large-tall405" parent="." unique_id=498694740 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -23.072113)
+
+[node name="block-grass-large-tall406" parent="." unique_id=1095695282 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall407" parent="." unique_id=1828096702 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall408" parent="." unique_id=1999589482 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall409" parent="." unique_id=785804278 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall410" parent="." unique_id=1956407415 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -22.64056)
+
+[node name="block-grass-large-tall411" parent="." unique_id=1170517641 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -22.850258)
+
+[node name="block-grass-large-tall412" parent="." unique_id=478021848 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -22.897766)
+
+[node name="block-grass-large-tall413" parent="." unique_id=1664652273 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -23.072113)
+
+[node name="block-grass-large-tall414" parent="." unique_id=791276349 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall415" parent="." unique_id=415722020 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall416" parent="." unique_id=85621652 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall417" parent="." unique_id=998458672 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall418" parent="." unique_id=1747570366 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -25.888966)
+
+[node name="block-grass-large-tall419" parent="." unique_id=178630582 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -26.098661)
+
+[node name="block-grass-large-tall420" parent="." unique_id=30815280 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -26.146168)
+
+[node name="block-grass-large-tall421" parent="." unique_id=737157111 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -26.320517)
+
+[node name="block-grass-large-tall422" parent="." unique_id=812697105 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall423" parent="." unique_id=956457924 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall424" parent="." unique_id=1690341326 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall425" parent="." unique_id=6407030 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall426" parent="." unique_id=431274050 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -25.888966)
+
+[node name="block-grass-large-tall427" parent="." unique_id=1984644730 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -26.098661)
+
+[node name="block-grass-large-tall428" parent="." unique_id=1314999579 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -26.146168)
+
+[node name="block-grass-large-tall429" parent="." unique_id=1550474920 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -26.320517)
+
+[node name="block-grass-large-tall430" parent="." unique_id=773865501 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -33.55603)
+
+[node name="block-grass-large-tall431" parent="." unique_id=952587326 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -33.55603)
+
+[node name="block-grass-large-tall432" parent="." unique_id=1714083471 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -33.55603)
+
+[node name="block-grass-large-tall433" parent="." unique_id=2086056646 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -33.55603)
+
+[node name="block-grass-large-tall434" parent="." unique_id=1131519855 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -35.02085)
+
+[node name="block-grass-large-tall435" parent="." unique_id=956048075 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -35.23055)
+
+[node name="block-grass-large-tall436" parent="." unique_id=361125464 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -35.278053)
+
+[node name="block-grass-large-tall437" parent="." unique_id=523912638 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -35.452404)
+
+[node name="block-grass-large-tall438" parent="." unique_id=1713879508 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -30.60399)
+
+[node name="block-grass-large-tall439" parent="." unique_id=275606945 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -30.60399)
+
+[node name="block-grass-large-tall440" parent="." unique_id=1581811694 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -30.60399)
+
+[node name="block-grass-large-tall441" parent="." unique_id=1678790746 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -30.60399)
+
+[node name="block-grass-large-tall442" parent="." unique_id=1374290498 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -32.068813)
+
+[node name="block-grass-large-tall443" parent="." unique_id=615792254 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -32.27851)
+
+[node name="block-grass-large-tall444" parent="." unique_id=619541476 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -32.326015)
+
+[node name="block-grass-large-tall445" parent="." unique_id=1109164204 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -32.500362)
+
+[node name="block-grass-large-tall446" parent="." unique_id=1949341944 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall447" parent="." unique_id=1702383608 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall448" parent="." unique_id=668347054 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall449" parent="." unique_id=48207295 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -29.190838)
+
+[node name="block-grass-large-tall450" parent="." unique_id=774094729 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -29.400536)
+
+[node name="block-grass-large-tall451" parent="." unique_id=1729128464 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -29.448044)
+
+[node name="block-grass-large-tall452" parent="." unique_id=1900719027 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall453" parent="." unique_id=505280249 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall454" parent="." unique_id=1331099344 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall455" parent="." unique_id=226451712 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall456" parent="." unique_id=1962039495 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -29.190838)
+
+[node name="block-grass-large-tall457" parent="." unique_id=979091581 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -29.400536)
+
+[node name="block-grass-large-tall458" parent="." unique_id=1809686972 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -29.448044)
+
+[node name="block-grass-large-tall459" parent="." unique_id=738012171 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -29.62239)
+
+[node name="block-grass-large-tall460" parent="." unique_id=57506754 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall461" parent="." unique_id=1816293134 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall462" parent="." unique_id=1346670392 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall463" parent="." unique_id=1767745203 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall464" parent="." unique_id=1805165402 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -32.439243)
+
+[node name="block-grass-large-tall465" parent="." unique_id=391473469 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -32.64894)
+
+[node name="block-grass-large-tall466" parent="." unique_id=952073596 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -32.696445)
+
+[node name="block-grass-large-tall467" parent="." unique_id=1296585570 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -32.870796)
+
+[node name="block-grass-large-tall468" parent="." unique_id=230924282 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall469" parent="." unique_id=1354646834 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall470" parent="." unique_id=786215314 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall471" parent="." unique_id=311438973 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall472" parent="." unique_id=1019530328 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -32.439243)
+
+[node name="block-grass-large-tall473" parent="." unique_id=1435452968 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -32.64894)
+
+[node name="block-grass-large-tall474" parent="." unique_id=1165382476 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -32.696445)
+
+[node name="block-grass-large-tall475" parent="." unique_id=792181649 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -32.870796)
+
+[node name="block-grass-large-tall476" parent="." unique_id=1380473188 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -40.20627)
+
+[node name="block-grass-large-tall477" parent="." unique_id=885869747 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -40.20627)
+
+[node name="block-grass-large-tall478" parent="." unique_id=1101082004 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -40.20627)
+
+[node name="block-grass-large-tall479" parent="." unique_id=680744747 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -40.20627)
+
+[node name="block-grass-large-tall480" parent="." unique_id=204636030 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -41.67109)
+
+[node name="block-grass-large-tall481" parent="." unique_id=245317662 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -41.880787)
+
+[node name="block-grass-large-tall482" parent="." unique_id=159183074 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -41.92829)
+
+[node name="block-grass-large-tall483" parent="." unique_id=24787157 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -42.102642)
+
+[node name="block-grass-large-tall484" parent="." unique_id=1142831442 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -37.254227)
+
+[node name="block-grass-large-tall485" parent="." unique_id=377068444 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -37.254227)
+
+[node name="block-grass-large-tall486" parent="." unique_id=1800307790 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -37.254227)
+
+[node name="block-grass-large-tall487" parent="." unique_id=1502133203 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -37.254227)
+
+[node name="block-grass-large-tall488" parent="." unique_id=864669783 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -38.719048)
+
+[node name="block-grass-large-tall489" parent="." unique_id=2135273998 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -38.92875)
+
+[node name="block-grass-large-tall490" parent="." unique_id=362212256 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -38.976254)
+
+[node name="block-grass-large-tall491" parent="." unique_id=297566767 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -39.1506)
+
+[node name="block-grass-large-tall492" parent="." unique_id=598902328 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall493" parent="." unique_id=40097313 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall494" parent="." unique_id=1657893298 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall495" parent="." unique_id=125173600 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -35.841076)
+
+[node name="block-grass-large-tall496" parent="." unique_id=831332386 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -36.050774)
+
+[node name="block-grass-large-tall497" parent="." unique_id=2050054247 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -36.09828)
+
+[node name="block-grass-large-tall498" parent="." unique_id=1037180718 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall499" parent="." unique_id=349916283 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall500" parent="." unique_id=2135408065 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall501" parent="." unique_id=355931160 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -33.94476)
+
+[node name="block-grass-large-tall502" parent="." unique_id=583376959 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -35.841076)
+
+[node name="block-grass-large-tall503" parent="." unique_id=71395127 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -36.050774)
+
+[node name="block-grass-large-tall504" parent="." unique_id=121658444 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -36.09828)
+
+[node name="block-grass-large-tall505" parent="." unique_id=1487274081 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -36.27263)
+
+[node name="block-grass-large-tall506" parent="." unique_id=1520501902 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall507" parent="." unique_id=691529276 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall508" parent="." unique_id=993080254 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall509" parent="." unique_id=1121513443 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall510" parent="." unique_id=1404622448 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -39.08948)
+
+[node name="block-grass-large-tall511" parent="." unique_id=1564834683 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -39.29918)
+
+[node name="block-grass-large-tall512" parent="." unique_id=606801687 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -39.346684)
+
+[node name="block-grass-large-tall513" parent="." unique_id=1218785259 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -39.521034)
+
+[node name="block-grass-large-tall514" parent="." unique_id=1776746127 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall515" parent="." unique_id=1917289337 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall516" parent="." unique_id=643969510 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall517" parent="." unique_id=269065728 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall518" parent="." unique_id=873817295 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -39.08948)
+
+[node name="block-grass-large-tall519" parent="." unique_id=1633060185 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -39.29918)
+
+[node name="block-grass-large-tall520" parent="." unique_id=1893377039 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -39.346684)
+
+[node name="block-grass-large-tall521" parent="." unique_id=63027477 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -39.521034)
+
+[node name="block-grass-large-tall522" parent="." unique_id=1061853162 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -46.730755)
+
+[node name="block-grass-large-tall523" parent="." unique_id=1608837911 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -46.730755)
+
+[node name="block-grass-large-tall524" parent="." unique_id=473639930 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -46.730755)
+
+[node name="block-grass-large-tall525" parent="." unique_id=1827449000 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -46.730755)
+
+[node name="block-grass-large-tall526" parent="." unique_id=1076160720 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -48.19558)
+
+[node name="block-grass-large-tall527" parent="." unique_id=519870897 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -48.405273)
+
+[node name="block-grass-large-tall528" parent="." unique_id=926760383 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -48.45278)
+
+[node name="block-grass-large-tall529" parent="." unique_id=899436128 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -48.62713)
+
+[node name="block-grass-large-tall530" parent="." unique_id=1092161159 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.2141285, -1.0014054, -47.24672)
+
+[node name="block-grass-large-tall531" parent="." unique_id=357087866 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.232262, -1.0014054, -47.45642)
+
+[node name="block-grass-large-tall532" parent="." unique_id=307713425 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.260839, -1.0014054, -47.503925)
+
+[node name="block-grass-large-tall533" parent="." unique_id=1843069728 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3883195, -1.0014054, -47.678272)
+
+[node name="block-grass-large-tall534" parent="." unique_id=2049988085 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010097146, -1.0014054, -43.778717)
+
+[node name="block-grass-large-tall535" parent="." unique_id=636241714 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -43.778717)
+
+[node name="block-grass-large-tall536" parent="." unique_id=1681758217 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -43.778717)
+
+[node name="block-grass-large-tall537" parent="." unique_id=913038495 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -43.778717)
+
+[node name="block-grass-large-tall538" parent="." unique_id=813884557 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -45.243538)
+
+[node name="block-grass-large-tall539" parent="." unique_id=1850316801 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -45.453236)
+
+[node name="block-grass-large-tall540" parent="." unique_id=506737820 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -45.500744)
+
+[node name="block-grass-large-tall541" parent="." unique_id=2014057238 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08271408, -1.0014054, -45.67509)
+
+[node name="block-grass-large-tall542" parent="." unique_id=824796522 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9745104, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall543" parent="." unique_id=549738179 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8947349, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall544" parent="." unique_id=1926027134 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall545" parent="." unique_id=1132454440 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7430944, -1.0014054, -42.365566)
+
+[node name="block-grass-large-tall546" parent="." unique_id=1995490613 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7612283, -1.0014054, -42.575264)
+
+[node name="block-grass-large-tall547" parent="." unique_id=2047787943 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7898064, -1.0014054, -42.62277)
+
+[node name="block-grass-large-tall548" parent="." unique_id=1882184082 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall549" parent="." unique_id=480055121 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall550" parent="." unique_id=907357873 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall551" parent="." unique_id=838592634 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall552" parent="." unique_id=1636819181 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -42.365566)
+
+[node name="block-grass-large-tall553" parent="." unique_id=151014724 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -42.575264)
+
+[node name="block-grass-large-tall554" parent="." unique_id=83404144 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -42.62277)
+
+[node name="block-grass-large-tall555" parent="." unique_id=402845492 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -42.79712)
+
+[node name="block-grass-large-tall556" parent="." unique_id=1930071930 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall557" parent="." unique_id=1412260276 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall558" parent="." unique_id=1606073466 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall559" parent="." unique_id=1880917260 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall560" parent="." unique_id=1347228291 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -45.613968)
+
+[node name="block-grass-large-tall561" parent="." unique_id=416827360 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -45.823666)
+
+[node name="block-grass-large-tall562" parent="." unique_id=321024251 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -45.871174)
+
+[node name="block-grass-large-tall563" parent="." unique_id=1583114815 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -46.04552)
+
+[node name="block-grass-large-tall564" parent="." unique_id=1002810469 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.514654, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall565" parent="." unique_id=921742162 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479068, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall566" parent="." unique_id=454616449 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.399292, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall567" parent="." unique_id=1581540519 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall568" parent="." unique_id=1246820984 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.247652, -1.0014054, -45.613968)
+
+[node name="block-grass-large-tall569" parent="." unique_id=976842172 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.265785, -1.0014054, -45.823666)
+
+[node name="block-grass-large-tall570" parent="." unique_id=1154832136 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.294363, -1.0014054, -45.871174)
+
+[node name="block-grass-large-tall571" parent="." unique_id=749490562 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.421843, -1.0014054, -46.04552)
+
+[node name="block-grass-large-tall572" parent="." unique_id=877938495 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -27.005753)
+
+[node name="block-grass-large-tall573" parent="." unique_id=1424575873 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -27.005753)
+
+[node name="block-grass-large-tall574" parent="." unique_id=1698307139 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -27.005753)
+
+[node name="block-grass-large-tall575" parent="." unique_id=1058520355 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -27.005753)
+
+[node name="block-grass-large-tall576" parent="." unique_id=1702952587 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -28.470573)
+
+[node name="block-grass-large-tall577" parent="." unique_id=285040570 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -28.680271)
+
+[node name="block-grass-large-tall578" parent="." unique_id=1258132220 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -28.727777)
+
+[node name="block-grass-large-tall579" parent="." unique_id=1306971126 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -28.902124)
+
+[node name="block-grass-large-tall580" parent="." unique_id=402399639 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -24.053713)
+
+[node name="block-grass-large-tall581" parent="." unique_id=29627446 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -24.053713)
+
+[node name="block-grass-large-tall582" parent="." unique_id=234823294 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -24.053713)
+
+[node name="block-grass-large-tall583" parent="." unique_id=2104999700 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -24.053713)
+
+[node name="block-grass-large-tall584" parent="." unique_id=2075774409 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -25.518534)
+
+[node name="block-grass-large-tall585" parent="." unique_id=546357867 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -25.728231)
+
+[node name="block-grass-large-tall586" parent="." unique_id=1583282659 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -25.775738)
+
+[node name="block-grass-large-tall587" parent="." unique_id=775867204 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -25.950087)
+
+[node name="block-grass-large-tall588" parent="." unique_id=76578843 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall589" parent="." unique_id=578531022 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall590" parent="." unique_id=1109677477 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall591" parent="." unique_id=369123237 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall592" parent="." unique_id=498141145 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -22.64056)
+
+[node name="block-grass-large-tall593" parent="." unique_id=964386333 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -22.850258)
+
+[node name="block-grass-large-tall594" parent="." unique_id=1883492609 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -22.897766)
+
+[node name="block-grass-large-tall595" parent="." unique_id=251962240 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -23.072113)
+
+[node name="block-grass-large-tall596" parent="." unique_id=1675346941 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall597" parent="." unique_id=1779256645 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall598" parent="." unique_id=1883726992 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall599" parent="." unique_id=191925917 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -21.17574)
+
+[node name="block-grass-large-tall600" parent="." unique_id=62646652 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -22.64056)
+
+[node name="block-grass-large-tall601" parent="." unique_id=1451361126 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -22.850258)
+
+[node name="block-grass-large-tall602" parent="." unique_id=494190229 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -22.897766)
+
+[node name="block-grass-large-tall603" parent="." unique_id=173743512 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -23.072113)
+
+[node name="block-grass-large-tall604" parent="." unique_id=476187629 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall605" parent="." unique_id=1942046527 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall606" parent="." unique_id=727076357 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall607" parent="." unique_id=1602958781 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall608" parent="." unique_id=131069693 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -25.888966)
+
+[node name="block-grass-large-tall609" parent="." unique_id=1009539761 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -26.098661)
+
+[node name="block-grass-large-tall610" parent="." unique_id=809594259 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -26.146168)
+
+[node name="block-grass-large-tall611" parent="." unique_id=1042348159 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -26.320517)
+
+[node name="block-grass-large-tall612" parent="." unique_id=702594058 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall613" parent="." unique_id=2085352431 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall614" parent="." unique_id=796771269 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall615" parent="." unique_id=1757017027 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -24.424143)
+
+[node name="block-grass-large-tall616" parent="." unique_id=583916663 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -25.888966)
+
+[node name="block-grass-large-tall617" parent="." unique_id=1397760281 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -26.098661)
+
+[node name="block-grass-large-tall618" parent="." unique_id=1693837766 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -26.146168)
+
+[node name="block-grass-large-tall619" parent="." unique_id=1437623615 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -26.320517)
+
+[node name="block-grass-large-tall620" parent="." unique_id=436280889 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -33.55603)
+
+[node name="block-grass-large-tall621" parent="." unique_id=1056078118 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -33.55603)
+
+[node name="block-grass-large-tall622" parent="." unique_id=999822200 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -33.55603)
+
+[node name="block-grass-large-tall623" parent="." unique_id=1173778889 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -33.55603)
+
+[node name="block-grass-large-tall624" parent="." unique_id=2123806450 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -35.02085)
+
+[node name="block-grass-large-tall625" parent="." unique_id=568238669 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -35.23055)
+
+[node name="block-grass-large-tall626" parent="." unique_id=610357203 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -35.278053)
+
+[node name="block-grass-large-tall627" parent="." unique_id=1748444050 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -35.452404)
+
+[node name="block-grass-large-tall628" parent="." unique_id=152324988 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -30.60399)
+
+[node name="block-grass-large-tall629" parent="." unique_id=1608743553 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -30.60399)
+
+[node name="block-grass-large-tall630" parent="." unique_id=1456113080 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -30.60399)
+
+[node name="block-grass-large-tall631" parent="." unique_id=571778005 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -30.60399)
+
+[node name="block-grass-large-tall632" parent="." unique_id=167333097 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -32.068813)
+
+[node name="block-grass-large-tall633" parent="." unique_id=784778539 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -32.27851)
+
+[node name="block-grass-large-tall634" parent="." unique_id=309834277 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -32.326015)
+
+[node name="block-grass-large-tall635" parent="." unique_id=1350385371 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -32.500362)
+
+[node name="block-grass-large-tall636" parent="." unique_id=1783225075 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall637" parent="." unique_id=256723941 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall638" parent="." unique_id=579504027 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall639" parent="." unique_id=1689925218 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -29.190838)
+
+[node name="block-grass-large-tall640" parent="." unique_id=643764463 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -29.400536)
+
+[node name="block-grass-large-tall641" parent="." unique_id=1881881220 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -29.448044)
+
+[node name="block-grass-large-tall642" parent="." unique_id=1296251674 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall643" parent="." unique_id=1279393849 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall644" parent="." unique_id=260712087 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall645" parent="." unique_id=1466454184 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -27.726017)
+
+[node name="block-grass-large-tall646" parent="." unique_id=342594021 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -29.190838)
+
+[node name="block-grass-large-tall647" parent="." unique_id=1495041856 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -29.400536)
+
+[node name="block-grass-large-tall648" parent="." unique_id=1350498361 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -29.448044)
+
+[node name="block-grass-large-tall649" parent="." unique_id=876686514 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -29.62239)
+
+[node name="block-grass-large-tall650" parent="." unique_id=1758114891 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall651" parent="." unique_id=1251449469 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall652" parent="." unique_id=1824036184 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall653" parent="." unique_id=483139951 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall654" parent="." unique_id=1794136737 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -32.439243)
+
+[node name="block-grass-large-tall655" parent="." unique_id=223296136 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -32.64894)
+
+[node name="block-grass-large-tall656" parent="." unique_id=923037541 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -32.696445)
+
+[node name="block-grass-large-tall657" parent="." unique_id=822528845 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -32.870796)
+
+[node name="block-grass-large-tall658" parent="." unique_id=153106051 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall659" parent="." unique_id=1505934311 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall660" parent="." unique_id=1906696109 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall661" parent="." unique_id=430387115 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -30.97442)
+
+[node name="block-grass-large-tall662" parent="." unique_id=1596832534 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -32.439243)
+
+[node name="block-grass-large-tall663" parent="." unique_id=244602893 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -32.64894)
+
+[node name="block-grass-large-tall664" parent="." unique_id=703658828 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -32.696445)
+
+[node name="block-grass-large-tall665" parent="." unique_id=294794468 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -32.870796)
+
+[node name="block-grass-large-tall666" parent="." unique_id=927001711 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -40.20627)
+
+[node name="block-grass-large-tall667" parent="." unique_id=359653735 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -40.20627)
+
+[node name="block-grass-large-tall668" parent="." unique_id=1687802159 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -40.20627)
+
+[node name="block-grass-large-tall669" parent="." unique_id=1775909368 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -40.20627)
+
+[node name="block-grass-large-tall670" parent="." unique_id=362997168 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -41.67109)
+
+[node name="block-grass-large-tall671" parent="." unique_id=775167965 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -41.880787)
+
+[node name="block-grass-large-tall672" parent="." unique_id=2074318715 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -41.92829)
+
+[node name="block-grass-large-tall673" parent="." unique_id=1029722391 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -42.102642)
+
+[node name="block-grass-large-tall674" parent="." unique_id=1100308898 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -37.254227)
+
+[node name="block-grass-large-tall675" parent="." unique_id=1884057439 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -37.254227)
+
+[node name="block-grass-large-tall676" parent="." unique_id=1906505624 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -37.254227)
+
+[node name="block-grass-large-tall677" parent="." unique_id=1396845743 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -37.254227)
+
+[node name="block-grass-large-tall678" parent="." unique_id=788416777 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -38.719048)
+
+[node name="block-grass-large-tall679" parent="." unique_id=1543329869 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -38.92875)
+
+[node name="block-grass-large-tall680" parent="." unique_id=77850842 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -38.976254)
+
+[node name="block-grass-large-tall681" parent="." unique_id=1805557901 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -39.1506)
+
+[node name="block-grass-large-tall682" parent="." unique_id=1300482720 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall683" parent="." unique_id=1810439115 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall684" parent="." unique_id=1358070697 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall685" parent="." unique_id=1382719791 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -35.841076)
+
+[node name="block-grass-large-tall686" parent="." unique_id=1729899824 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -36.050774)
+
+[node name="block-grass-large-tall687" parent="." unique_id=408747435 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -36.09828)
+
+[node name="block-grass-large-tall688" parent="." unique_id=798566266 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall689" parent="." unique_id=716891549 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall690" parent="." unique_id=581162767 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -34.376255)
+
+[node name="block-grass-large-tall691" parent="." unique_id=1037151315 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -33.94476)
+
+[node name="block-grass-large-tall692" parent="." unique_id=365370627 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -35.841076)
+
+[node name="block-grass-large-tall693" parent="." unique_id=944839126 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -36.050774)
+
+[node name="block-grass-large-tall694" parent="." unique_id=652162001 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -36.09828)
+
+[node name="block-grass-large-tall695" parent="." unique_id=213121664 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -36.27263)
+
+[node name="block-grass-large-tall696" parent="." unique_id=1633399686 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall697" parent="." unique_id=1449573707 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall698" parent="." unique_id=1036604172 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall699" parent="." unique_id=141590221 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall700" parent="." unique_id=1390385967 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -39.08948)
+
+[node name="block-grass-large-tall701" parent="." unique_id=1271316578 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -39.29918)
+
+[node name="block-grass-large-tall702" parent="." unique_id=1879030324 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -39.346684)
+
+[node name="block-grass-large-tall703" parent="." unique_id=1955247938 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -39.521034)
+
+[node name="block-grass-large-tall704" parent="." unique_id=908805499 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall705" parent="." unique_id=742756293 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall706" parent="." unique_id=916559055 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall707" parent="." unique_id=1834014788 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -37.624657)
+
+[node name="block-grass-large-tall708" parent="." unique_id=1393144177 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -39.08948)
+
+[node name="block-grass-large-tall709" parent="." unique_id=1963001808 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -39.29918)
+
+[node name="block-grass-large-tall710" parent="." unique_id=380354684 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -39.346684)
+
+[node name="block-grass-large-tall711" parent="." unique_id=1626058904 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -39.521034)
+
+[node name="block-grass-large-tall712" parent="." unique_id=842336144 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -46.730755)
+
+[node name="block-grass-large-tall713" parent="." unique_id=2099056651 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -46.730755)
+
+[node name="block-grass-large-tall714" parent="." unique_id=1522855161 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -46.730755)
+
+[node name="block-grass-large-tall715" parent="." unique_id=612756124 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -46.730755)
+
+[node name="block-grass-large-tall716" parent="." unique_id=1212157435 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -48.19558)
+
+[node name="block-grass-large-tall717" parent="." unique_id=267981898 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -48.405273)
+
+[node name="block-grass-large-tall718" parent="." unique_id=7782334 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -48.45278)
+
+[node name="block-grass-large-tall719" parent="." unique_id=649579801 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -48.62713)
+
+[node name="block-grass-large-tall720" parent="." unique_id=1427283603 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.904692, -1.0014054, -47.24672)
+
+[node name="block-grass-large-tall721" parent="." unique_id=1428388457 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.922825, -1.0014054, -47.45642)
+
+[node name="block-grass-large-tall722" parent="." unique_id=1526303519 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.951403, -1.0014054, -47.503925)
+
+[node name="block-grass-large-tall723" parent="." unique_id=1817547047 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.078882, -1.0014054, -47.678272)
+
+[node name="block-grass-large-tall724" parent="." unique_id=1848639324 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.700661, -1.0014054, -43.778717)
+
+[node name="block-grass-large-tall725" parent="." unique_id=1422854073 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -43.778717)
+
+[node name="block-grass-large-tall726" parent="." unique_id=1661170759 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -43.778717)
+
+[node name="block-grass-large-tall727" parent="." unique_id=852122012 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -43.778717)
+
+[node name="block-grass-large-tall728" parent="." unique_id=1173672055 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -45.243538)
+
+[node name="block-grass-large-tall729" parent="." unique_id=1004056323 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -45.453236)
+
+[node name="block-grass-large-tall730" parent="." unique_id=1284742089 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -45.500744)
+
+[node name="block-grass-large-tall731" parent="." unique_id=2011151725 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.607849, -1.0014054, -45.67509)
+
+[node name="block-grass-large-tall732" parent="." unique_id=75833113 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.665073, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall733" parent="." unique_id=1533175864 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.585299, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall734" parent="." unique_id=1523811638 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall735" parent="." unique_id=296362256 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.433659, -1.0014054, -42.365566)
+
+[node name="block-grass-large-tall736" parent="." unique_id=1016095625 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.451792, -1.0014054, -42.575264)
+
+[node name="block-grass-large-tall737" parent="." unique_id=1699267055 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.48037, -1.0014054, -42.62277)
+
+[node name="block-grass-large-tall738" parent="." unique_id=1492127019 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall739" parent="." unique_id=712893950 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall740" parent="." unique_id=697613780 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall741" parent="." unique_id=1055480870 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -40.90074)
+
+[node name="block-grass-large-tall742" parent="." unique_id=1537984231 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -42.365566)
+
+[node name="block-grass-large-tall743" parent="." unique_id=595014091 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -42.575264)
+
+[node name="block-grass-large-tall744" parent="." unique_id=712109766 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -42.62277)
+
+[node name="block-grass-large-tall745" parent="." unique_id=637880316 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -42.79712)
+
+[node name="block-grass-large-tall746" parent="." unique_id=370514860 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall747" parent="." unique_id=136695784 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall748" parent="." unique_id=1309048194 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall749" parent="." unique_id=34396624 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall750" parent="." unique_id=1886726078 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -45.613968)
+
+[node name="block-grass-large-tall751" parent="." unique_id=649615716 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -45.823666)
+
+[node name="block-grass-large-tall752" parent="." unique_id=1802154914 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -45.871174)
+
+[node name="block-grass-large-tall753" parent="." unique_id=1730901477 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -46.04552)
+
+[node name="block-grass-large-tall754" parent="." unique_id=1267209106 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.205217, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall755" parent="." unique_id=1569536965 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.169632, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall756" parent="." unique_id=385913723 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.089855, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall757" parent="." unique_id=820207383 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -44.149147)
+
+[node name="block-grass-large-tall758" parent="." unique_id=815632136 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.938215, -1.0014054, -45.613968)
+
+[node name="block-grass-large-tall759" parent="." unique_id=126885346 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.956348, -1.0014054, -45.823666)
+
+[node name="block-grass-large-tall760" parent="." unique_id=1065247603 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.984926, -1.0014054, -45.871174)
+
+[node name="block-grass-large-tall761" parent="." unique_id=1659781805 instance=ExtResource("4_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112406, -1.0014054, -46.04552)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1257239846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49000192, 0)
+visible = false
+use_collision = true
+size = Vector3(100, 1, 100)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1849784771]
+transform = Transform3D(0.834734, 0.088152625, -0.5435515, 0.46563974, 0.41391197, 0.7822125, 0.29393655, -0.9060386, 0.3044591, 0, 0, 0)
+
+[node name="barbecue_grill" parent="." unique_id=1191751784 instance=ExtResource("6_i5arm")]
+transform = Transform3D(-3.7335124, 0, -1.4355782, 0, 4, 0, 1.4355782, 0, -3.7335124, -8.1232395, 1.0555813, -17.80267)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="barbecue_grill" unique_id=1584180547]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="barbecue_grill/StaticBody3D" unique_id=1887258391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0019454956, 0.21173096, -0.0022621155)
+shape = SubResource("CylinderShape3D_i5arm")
+
+[node name="Area3D" type="Area3D" parent="barbecue_grill/StaticBody3D" unique_id=1559954778]
+script = ExtResource("7_wc5p8")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="barbecue_grill/StaticBody3D/Area3D" unique_id=1723179518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014328003, 0.23143005, 0.009573936)
+shape = SubResource("BoxShape3D_cywih")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="barbecue_grill/StaticBody3D/Area3D" unique_id=1122336080]
+visible = false
+
+[node name="CookingLabel" type="Label" parent="barbecue_grill/StaticBody3D/Area3D/CanvasLayer" unique_id=61113586]
+offset_right = 138.0
+offset_bottom = 26.0
+text = "Жарим котлету..."
+
+[node name="CutletMesh" parent="barbecue_grill/StaticBody3D/Area3D" unique_id=453008403 instance=ExtResource("8_jsk3o")]
+transform = Transform3D(-0.09993906, 0, -0.0034899444, 0, 0.1, 0, 0.0034899444, 0, -0.09993906, 0.019107103, 0.4323063, -0.03611517)
+visible = false
+
+[node name="CookingCamera" type="Camera3D" parent="barbecue_grill/StaticBody3D" unique_id=1075293124]
+transform = Transform3D(-0.24418673, -0.034452677, 0.041059114, -6.19506e-10, 0.19151112, 0.1606969, -0.05359886, 0.15696019, -0.1870579, 0.06664741, 0.6592171, -0.33731413)
+fov = 50.675762
