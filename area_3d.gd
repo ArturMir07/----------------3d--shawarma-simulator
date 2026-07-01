@@ -3,7 +3,12 @@ extends Area3D
 @onready var cooking_camera: Camera3D = $"../CookingCamera"
 @onready var canvas_layer: CanvasLayer = $CanvasLayer
 @onready var cooking_label: Label = $CanvasLayer/CookingLabel
-@onready var cutlet_mesh: Node3D = $CutletMesh  # Наш 3D стейк
+@onready var cutlet_mesh: Node3D = $CutletMesh  # Твой 3D стейк
+
+# НАСТРОЙКА УГЛОВ ПРЯМО ИЗ ИНСПЕКТОРА GODOT (Справа)
+@export var steak_flat_x: float = 90.0  # Меняй это число (0, 90, -90), чтобы уложить стейк ровно
+@export var steak_flat_y: float = 23.0  # Поворот вдоль решетки мангала
+@export var steak_flat_z: float = 0.0
 
 var player_inside: bool = false
 var current_player: CharacterBody3D = null
@@ -15,11 +20,14 @@ var side_b_progress: float = 0.0
 var is_side_a: bool = true 
 const COOK_SPEED = 25.0 
 
-# Переменные для физики полета стейка (чистая высота Y)
+# Переменные для физики полета стейка (высота Y)
 var cutlet_base_y: float = 0.0
 var cutlet_jump_velocity: float = 0.0
-var target_rotation_x: float = 90.0 # Стартуем с 90 градусов, так как он лежит на боку
 const GRAVITY: float = -15.0
+
+# Переменные для изолированного вращения
+var current_flip_angle: float = 0.0
+var target_flip_angle: float = 0.0
 
 func _ready() -> void:
 	body_entered.connect(_on_body_entered)
@@ -49,8 +57,22 @@ func _process(delta: float) -> void:
 		else:
 			side_b_progress = move_toward(side_b_progress, 100.0, COOK_SPEED * delta)
 		
-		# 2. Текст на экране
-		cooking_label.text = "СТОРОНА А (Мясо): " + str(int(side_a_progress)) + "%\n" + "СТОРОНА Б (Корочка): " + str(int(side_b_progress)) + "%\n[ПРОБЕЛ] - ПЕРЕВЕРНУТЬ СТЕЙК | [Q] - ВЫХОД"
+		# --- БЛОК ОПРЕДЕЛЕНИЯ СТАТУСА ---
+		var status_a = "[Сырой]"
+		if side_a_progress >= 45.0 and side_a_progress < 85.0: 
+			status_a = "[Хороший]"
+		elif side_a_progress >= 85.0: 
+			status_a = "[Идеальный]"
+
+		var status_b = "[Сырой]"
+		if side_b_progress >= 45.0 and side_b_progress < 85.0: 
+			status_b = "[Хороший]"
+		elif side_b_progress >= 85.0: 
+			status_b = "[Идеальный]"
+		# -------------------------------
+		
+		# 2. Текст на экране с динамическими статусами
+		cooking_label.text = "СТОРОНА А (Мясо): " + str(int(side_a_progress)) + "% " + status_a + "\n" + "СТОРОНА Б (Корочка): " + str(int(side_b_progress)) + "% " + status_b + "\n[ПРОБЕЛ] - ПЕРЕВЕРНУТЬ СТЕЙК | [Q] - ВЫХОД"
 		
 		# 3. Переворот на Пробел
 		if Input.is_action_just_pressed("ui_accept"):
@@ -64,8 +86,9 @@ func _process(delta: float) -> void:
 			cutlet_mesh.transform.origin.y = cutlet_base_y
 			cutlet_jump_velocity = 0.0
 		
-		# Плавный переворот стейка в воздухе на 180 градусов (ось X)
-		cutlet_mesh.rotation_degrees.x = move_toward(cutlet_mesh.rotation_degrees.x, target_rotation_x, 720.0 * delta)
+		# 5. МАТЕМАТИЧЕСКИ ЧИСТЫЙ КУВЫРОК
+		current_flip_angle = move_toward(current_flip_angle, target_flip_angle, 720.0 * delta)
+		cutlet_mesh.rotation_degrees = Vector3(steak_flat_x + current_flip_angle, steak_flat_y, steak_flat_z)
 
 		if side_a_progress >= 100.0 and side_b_progress >= 100.0:
 			finish_cooking()
@@ -78,8 +101,11 @@ func start_cooking_mini_game() -> void:
 	
 	cutlet_base_y = cutlet_mesh.transform.origin.y
 	cutlet_mesh.transform.origin.y = cutlet_base_y
-	cutlet_mesh.rotation_degrees.x = 90.0 # Сбрасываем в горизонтальное положение
-	target_rotation_x = 90.0
+	
+	# Сбрасываем кувырок в ноль при старте игры
+	current_flip_angle = 0.0
+	target_flip_angle = 0.0
+	cutlet_mesh.rotation_degrees = Vector3(steak_flat_x, steak_flat_y, steak_flat_z)
 	
 	cutlet_mesh.visible = true
 	canvas_layer.visible = true
@@ -106,8 +132,8 @@ func stop_cooking_mini_game() -> void:
 func flip_cutlet() -> void:
 	is_side_a = !is_side_a
 	cutlet_jump_velocity = 4.5
-	target_rotation_x += 180.0
-	print("Стейк идеально подлетел вверх!")
+	target_flip_angle += 180.0  # Просто прибавляем 180 градусов к анимации
+	print("Стейк ровно перевернулся!")
 
 func finish_cooking() -> void:
 	print("Стейк готов!")
